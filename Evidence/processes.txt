@@ -1,0 +1,9 @@
+User: analyst
+
+Commands Executed
+
+whoami
+pwd
+ls
+cat /etc/passwd
+sudo apt update

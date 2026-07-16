@@ -1,0 +1,20 @@
+Alert Name:
+Multiple Failed SSH Login Attempts
+
+Severity:
+High
+
+Source IP:
+203.0.113.45
+
+Destination Host:
+192.168.64.10
+
+Destination Port:
+22
+
+Time:
+08:12 UTC
+
+Description:
+Repeated failed SSH authentication attempts detected against a Linux server.

